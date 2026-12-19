@@ -1,0 +1,12 @@
+target/
+.git/
+.gitignore
+.gitattributes
+.mvn/
+mvnw
+mvnw.cmd
+*.md
+*.json
+.idea/
+.vscode/
+

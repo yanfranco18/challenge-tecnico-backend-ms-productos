@@ -1,0 +1,11 @@
+services:
+  ms-productos:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ms-productos:1.0.0
+    container_name: ms-productos
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+
